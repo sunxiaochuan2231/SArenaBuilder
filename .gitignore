@@ -1,0 +1,13 @@
+/.xmake/
+/build/
+/bin/
+/work/
+/release/
+*.pdb
+*.dll
+*.sgpk
+*.mcstructure
+*.zip
+*.log
+*.tmp
+*.sqlite*
